@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TUĞBA Jordan | ملابس نسائية تركية فاخرة</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #f5f0e8;
+    --dark: #1a1410;
+    --gold: #c9a96e;
+    --gold-light: #e8d5a3;
+    --burgundy: #6b2737;
+    --text: #2d2520;
+    --muted: #8a7968;
+  }
+
+- { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+font-family: ‘Tajawal’, sans-serif;
+background: var(–cream);
+color: var(–text);
+overflow-x: hidden;
+}
+
+/* ── NAV ── */
+nav {
+position: fixed; top: 0; width: 100%; z-index: 100;
+display: flex; align-items: center; justify-content: space-between;
+padding: 1.2rem 3rem;
+background: rgba(26,20,16,0.95);
+backdrop-filter: blur(12px);
+border-bottom: 1px solid rgba(201,169,110,0.15);
+transition: all 0.3s;
+}
+nav.scrolled { padding: 0.8rem 3rem; box-shadow: 0 2px 30px rgba(0,0,0,0.3); }
+
+.nav-logo {
+font-family: ‘Cormorant Garamond’, serif;
+font-size: 1.8rem; font-weight: 300; letter-spacing: 0.3em;
+color: #ffffff; text-decoration: none;
+}
+.nav-logo span { color: var(–gold); }
+
+.nav-links { display: flex; gap: 2.5rem; list-style: none; }
+.nav-links a {
+font-size: 0.85rem; letter-spacing: 0.12em; color: rgba(255,255,255,0.8);
+text-decoration: none; font-weight: 400;
+position: relative; padding-bottom: 3px;
+transition: color 0.3s;
+}
+.nav-links a::after {
+content: ‘’; position: absolute; bottom: 0; right: 0;
+width: 0; height: 1px; background: var(–gold);
+transition: width 0.3s;
+}
+.nav-links a:hover::after { width: 100%; }
+.nav-links a:hover { color: var(–gold); }
+
+.nav-cta {
+background: var(–gold); color: var(–dark) !important;
+padding: 0.5rem 1.5rem; letter-spacing: 0.15em;
+font-size: 0.75rem !important; font-weight: 700 !important;
+transition: background 0.3s !important;
+}
+.nav-cta::after { display: none !important; }
+.nav-cta:hover { background: #fff !important; color: var(–dark) !important; }
+
+/* hamburger */
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+.hamburger span { width: 24px; height: 1.5px; background: #fff; transition: all 0.3s; }
+
+/* ── HERO ── */
+#hero {
+min-height: 100vh;
+display: grid; grid-template-columns: 1fr 1fr;
+padding-top: 80px;
+position: relative; overflow: hidden;
+background: var(–dark);
+}
+
+.hero-left {
+display: flex; flex-direction: column; justify-content: center;
+padding: 5rem 4rem 5rem 5rem;
+position: relative; z-index: 2;
+background: var(–dark);
+}
+
+.hero-tag {
+font-family: ‘Cormorant Garamond’, serif;
+font-style: italic; font-size: 1rem;
+color: var(–gold); letter-spacing: 0.2em;
+margin-bottom: 1.5rem;
+animation: fadeUp 0.8s ease both;
+}
+
+.hero-title {
+font-family: ‘Cormorant Garamond’, serif;
+font-size: clamp(3rem, 5vw, 5.5rem);
+font-weight: 300; line-height: 1.05;
+color: #ffffff;
+animation: fadeUp 0.8s 0.15s ease both;
+}
+.hero-title em { font-style: italic; color: var(–gold); }
+
+.hero-sub {
+font-size: 1rem; color: rgba(255,255,255,0.75);
+line-height: 1.9; max-width: 380px;
+margin-top: 1.8rem;
+animation: fadeUp 0.8s 0.3s ease both;
+}
+
+.hero-divider {
+width: 60px; height: 1px; background: var(–gold);
+margin: 2rem 0;
+animation: expandWidth 1s 0.4s ease both;
+}
+
+.hero-btns {
+display: flex; gap: 1.2rem; flex-wrap: wrap;
+animation: fadeUp 0.8s 0.45s ease both;
+}
+
+.btn-primary {
+background: var(–gold); color: var(–dark);
+padding: 1rem 2.5rem; font-size: 0.85rem;
+letter-spacing: 0.2em; font-family: ‘Tajawal’, sans-serif;
+font-weight: 700;
+border: none; cursor: pointer;
+text-decoration: none; display: inline-block;
+transition: all 0.3s;
+}
+.btn-primary:hover { background: #fff; color: var(–dark); transform: translateY(-2px); }
+
+.btn-outline {
+background: transparent; color: #ffffff;
+padding: 1rem 2.5rem; font-size: 0.85rem;
+letter-spacing: 0.2em; font-family: ‘Tajawal’, sans-serif;
+border: 1px solid rgba(255,255,255,0.5); cursor: pointer;
+text-decoration: none; display: inline-block;
+transition: all 0.3s;
+}
+.btn-outline:hover { background: rgba(255,255,255,0.1); border-color: #fff; }
+
+.hero-stats {
+display: flex; gap: 3rem; margin-top: 3rem;
+animation: fadeUp 0.8s 0.6s ease both;
+}
+.stat-num {
+font-family: ‘Cormorant Garamond’, serif;
+font-size: 2.2rem; font-weight: 300; color: var(–gold);
+}
+.stat-label { font-size: 0.75rem; color: rgba(255,255,255,0.55); letter-spacing: 0.1em; }
+
+.hero-right {
+position: relative; overflow: hidden;
+animation: fadeIn 1.2s 0.2s ease both;
+}
+.hero-img {
+width: 100%; height: 100%; object-fit: cover;
+object-position: top center;
+filter: brightness(0.95) contrast(1.05);
+}
+.hero-img-placeholder {
+width: 100%; height: 100%; min-height: 600px;
+background: linear-gradient(135deg, #3d1f2a 0%, #6b2737 40%, #c9a96e 100%);
+display: flex; align-items: center; justify-content: center;
+flex-direction: column; gap: 1rem;
+}
+.hero-img-placeholder .big-logo {
+font-family: ‘Cormorant Garamond’, serif;
+font-size: 5rem; font-weight: 300; color: rgba(245,240,232,0.9);
+letter-spacing: 0.3em;
+}
+.hero-img-placeholder p { color: rgba(245,240,232,0.6); font-size: 0.9rem; letter-spacing: 0.2em; }
+
+.hero-overlay {
+position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+background: linear-gradient(to left, transparent 50%, var(–dark) 95%);
+z-index: 1;
+}
+
+/* 3D floating card */
+.floating-card {
+position: absolute; bottom: 3rem; left: -2rem; z-index: 3;
+background: rgba(245,240,232,0.95);
+backdrop-filter: blur(20px);
+padding: 1.5rem 2rem;
+border-right: 3px solid var(–gold);
+box-shadow: 20px 20px 60px rgba(0,0,0,0.15);
+animation: float 6s ease-in-out infinite, fadeUp 0.8s 0.8s ease both;
+}
+.fc-label { font-size: 0.7rem; color: var(–muted); letter-spacing: 0.15em; margin-bottom: 0.3rem; }
+.fc-value { font-family: ‘Cormorant Garamond’, serif; font-size: 1.5rem; color: var(–dark); }
+.fc-stars { color: var(–gold); font-size: 0.9rem; margin-top: 0.3rem; }
+
+/* ── MARQUEE ── */
+.marquee-bar {
+background: var(–dark); color: var(–gold-light);
+padding: 0.9rem 0; overflow: hidden;
+font-family: ‘Cormorant Garamond’, serif;
+font-style: italic; font-size: 1rem; letter-spacing: 0.15em;
+}
+.marquee-track {
+display: flex; width: max-content;
+animation: marquee 25s linear infinite;
+}
+.marquee-track span { padding: 0 2rem; }
+.marquee-dot { color: var(–burgundy); }
+
+/* ── SECTION BASE ── */
+section { padding: 6rem 5rem; }
+
+.section-tag {
+font-family: ‘Cormorant Garamond’, serif;
+font-style: italic; font-size: 0.9rem; color: var(–gold);
+letter-spacing: 0.25em; display: block; margin-bottom: 0.8rem;
+}
+.section-title {
+font-family: ‘Cormorant Garamond’, serif;
+font-size: clamp(2rem, 3.5vw, 3.5rem); font-weight: 300;
+color: var(–dark); line-height: 1.15;
+}
+
+/* ── ABOUT ── */
+#about {
+display: grid; grid-template-columns: 1fr 1fr; gap: 6rem;
+align-items: center;
+}
+.about-visual {
+position: relative; height: 500px;
+}
+.about-img-main {
+width: 75%; height: 100%;
+background: linear-gradient(160deg, #6b2737, #3d1f2a);
+position: absolute; right: 0; top: 0;
+display: flex; align-items: center; justify-content: center;
+overflow: hidden;
+}
+.about-img-main img { width: 100%; height: 100%; object-fit: cover; }
+.about-img-main .placeholder-text {
+font-family: ‘Cormorant Garamond’, serif;
+font-size: 3rem; color: rgba(245,240,232,0.4);
+letter-spacing: 0.2em;
+}
+.about-img-accent {
+position: absolute; left: 0; bottom: -2rem;
+width: 45%; height: 55%;
+background: var(–gold);
+z-index: 2;
+display: flex; align-items: center; justify-content: center;
+}
+.about-img-accent::before {
+content: ‘’; position: absolute; inset: 8px;
+border: 1px solid rgba(245,240,232,0.5);
+}
+.about-img-accent .accent-logo {
+font-family: ‘Cormorant Garamond’, serif;
+font-size: 2rem; color: var(–dark); font-weight: 300;
+letter-spacing: 0.2em;
+}
+
+.about-content { padding-right: 2rem; }
+.about-content p { color: var(–muted); line-height: 2; margin-top: 1.5rem; }
+.about-features { margin-top: 2.5rem; display: flex; flex-direction: column; gap: 1rem; }
+.feat-item { display: flex; align-items: center; gap: 1rem; }
+.feat-icon { width: 36px; height: 36px; background: var(–gold); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1rem; }
+.feat-text { font-size: 0.9rem; color: var(–text); }
+
+/* ── PRODUCTS ── */
+#products { background: white; }
+.products-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3.5rem; }
+.products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem; }
+
+.product-card {
+position: relative; overflow: hidden;
+cursor: pointer; group: true;
+transition: transform 0.3s;
+}
+.product-card:hover { transform: translateY(-6px); }
+.product-card:hover .product-overlay { opacity: 1; }
+.product-card:hover .product-img { transform: scale(1.05); }
+
+.product-img-wrap { height: 360px; overflow: hidden; background: #f0ebe2; position: relative; }
+.product-img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+.product-placeholder {
+width: 100%; height: 100%;
+display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 0.5rem;
+background: linear-gradient(135deg, #f0ebe2, #e8ddd0);
+}
+.product-placeholder .ph-icon { font-size: 3rem; opacity: 0.3; }
+.product-placeholder .ph-text { font-family: ‘Cormorant Garamond’, serif; font-size: 1rem; color: var(–muted); letter-spacing: 0.2em; }
+
+.product-overlay {
+position: absolute; inset: 0; background: rgba(26,20,16,0.6);
+display: flex; align-items: center; justify-content: center;
+opacity: 0; transition: opacity 0.3s;
+}
+.product-overlay button {
+background: var(–cream); color: var(–dark);
+border: none; padding: 0.8rem 2rem;
+font-family: ‘Tajawal’, sans-serif; font-size: 0.8rem;
+letter-spacing: 0.15em; cursor: pointer;
+transition: all 0.2s;
+}
+.product-overlay button:hover { background: var(–gold); }
+
+.product-badge {
+position: absolute; top: 1rem; right: 1rem;
+background: var(–burgundy); color: white;
+font-size: 0.7rem; padding: 0.3rem 0.8rem; letter-spacing: 0.1em;
+}
+
+.product-info { padding: 1.2rem 0; }
+.product-name { font-family: ‘Cormorant Garamond’, serif; font-size: 1.2rem; color: var(–dark); }
+.product-meta { display: flex; justify-content: space-between; align-items: center; margin-top: 0.5rem; }
+.product-price { color: var(–gold); font-weight: 500; font-size: 0.95rem; }
+.product-category { font-size: 0.75rem; color: var(–muted); letter-spacing: 0.1em; }
+
+/* ── ORDER FORM ── */
+#order { background: var(–dark); color: var(–cream); }
+#order .section-tag { color: var(–gold); }
+#order .section-title { color: var(–cream); }
+
+.order-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; margin-top: 3rem; }
+.order-info p { color: rgba(245,240,232,0.6); line-height: 2; margin-top: 1rem; }
+.contact-items { margin-top: 2.5rem; display: flex; flex-direction: column; gap: 1.2rem; }
+.contact-item { display: flex; align-items: center; gap: 1rem; }
+.c-icon { font-size: 1.2rem; color: var(–gold); }
+.c-text { color: rgba(245,240,232,0.8); font-size: 0.9rem; }
+.c-text a { color: inherit; text-decoration: none; }
+.c-text a:hover { color: var(–gold); }
+
+.order-form { display: flex; flex-direction: column; gap: 1.2rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.5rem; }
+.form-group label { font-size: 0.75rem; letter-spacing: 0.15em; color: rgba(245,240,232,0.5); }
+.form-group input,
+.form-group select,
+.form-group textarea {
+background: rgba(255,255,255,0.06);
+border: 1px solid rgba(201,169,110,0.2);
+color: var(–cream); padding: 0.9rem 1rem;
+font-family: ‘Tajawal’, sans-serif; font-size: 0.9rem;
+outline: none; transition: border-color 0.3s;
+width: 100%;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus { border-color: var(–gold); }
+.form-group select option { background: var(–dark); }
+.form-group textarea { resize: vertical; min-height: 100px; }
+.form-submit {
+background: var(–gold); color: var(–dark);
+border: none; padding: 1.1rem 2rem;
+font-family: ‘Tajawal’, sans-serif; font-size: 0.85rem;
+letter-spacing: 0.2em; cursor: pointer;
+transition: all 0.3s; margin-top: 0.5rem;
+}
+.form-submit:hover { background: var(–cream); transform: translateY(-2px); }
+
+/* ── TESTIMONIALS ── */
+#reviews { background: var(–cream); }
+.reviews-intro { text-align: center; margin-bottom: 3.5rem; }
+.overall-rating { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 1rem; }
+.rating-num { font-family: ‘Cormorant Garamond’, serif; font-size: 3rem; color: var(–dark); }
+.rating-stars { color: var(–gold); font-size: 1.3rem; }
+.rating-count { font-size: 0.8rem; color: var(–muted); }
+
+.reviews-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+.review-card {
+background: white; padding: 2rem;
+border-top: 3px solid var(–gold);
+transition: transform 0.3s, box-shadow 0.3s;
+}
+.review-card:hover { transform: translateY(-4px); box-shadow: 0 15px 40px rgba(0,0,0,0.08); }
+.review-stars { color: var(–gold); font-size: 0.9rem; margin-bottom: 1rem; }
+.review-text { color: var(–muted); line-height: 1.9; font-size: 0.95rem; }
+.review-author { display: flex; align-items: center; gap: 0.8rem; margin-top: 1.5rem; }
+.review-avatar { width: 36px; height: 36px; border-radius: 50%; background: var(–gold); display: flex; align-items: center; justify-content: center; color: var(–dark); font-weight: 600; font-size: 0.8rem; }
+.review-name { font-weight: 500; font-size: 0.9rem; }
+
+/* ── MAP ── */
+#location { background: white; }
+.location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+.map-embed { height: 380px; border: none; width: 100%; filter: grayscale(20%) contrast(1.1); }
+.location-info p { color: var(–muted); line-height: 2; margin-top: 1rem; }
+.hours-list { margin-top: 2rem; display: flex; flex-direction: column; gap: 0.8rem; }
+.hour-row { display: flex; justify-content: space-between; padding-bottom: 0.8rem; border-bottom: 1px solid rgba(201,169,110,0.2); font-size: 0.9rem; }
+.hour-day { color: var(–text); }
+.hour-time { color: var(–gold); }
+.directions-btn {
+display: inline-block; margin-top: 2rem;
+background: var(–dark); color: var(–cream);
+padding: 0.9rem 2.2rem; text-decoration: none;
+font-size: 0.8rem; letter-spacing: 0.2em;
+transition: background 0.3s;
+}
+.directions-btn:hover { background: var(–gold); color: var(–dark); }
+
+/* ── FOOTER ── */
+footer {
+background: var(–dark); color: rgba(245,240,232,0.6);
+padding: 4rem 5rem 2rem;
+}
+.footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 4rem; margin-bottom: 3rem; }
+.footer-logo {
+font-family: ‘Cormorant Garamond’, serif;
+font-size: 2rem; font-weight: 300; color: var(–cream);
+letter-spacing: 0.3em; margin-bottom: 1rem;
+}
+.footer-logo span { color: var(–gold); }
+.footer-about { font-size: 0.9rem; line-height: 1.9; }
+.footer-heading { font-size: 0.75rem; letter-spacing: 0.2em; color: var(–gold); margin-bottom: 1.2rem; }
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
+.footer-links a { color: rgba(245,240,232,0.6); text-decoration: none; font-size: 0.9rem; transition: color 0.3s; }
+.footer-links a:hover { color: var(–gold); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; }
+.footer-copy { font-size: 0.8rem; }
+.social-links { display: flex; gap: 1rem; }
+.social-link {
+width: 36px; height: 36px; border: 1px solid rgba(201,169,110,0.3);
+display: flex; align-items: center; justify-content: center;
+color: rgba(245,240,232,0.6); text-decoration: none;
+font-size: 0.8rem; transition: all 0.3s;
+}
+.social-link:hover { border-color: var(–gold); color: var(–gold); }
+
+/* ── MODAL ── */
+.modal { display: none; position: fixed; inset: 0; z-index: 200; align-items: center; justify-content: center; }
+.modal.open { display: flex; }
+.modal-bg { position: absolute; inset: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(4px); }
+.modal-box {
+position: relative; background: var(–cream);
+padding: 3rem; max-width: 500px; width: 90%;
+animation: scaleIn 0.3s ease;
+}
+.modal-close { position: absolute; top: 1rem; left: 1rem; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(–muted); }
+.modal-title { font-family: ‘Cormorant Garamond’, serif; font-size: 1.8rem; color: var(–dark); margin-bottom: 0.5rem; }
+.modal-sub { font-size: 0.85rem; color: var(–muted); margin-bottom: 1.5rem; }
+.modal-form { display: flex; flex-direction: column; gap: 1rem; }
+.modal-input {
+background: white; border: 1px solid rgba(201,169,110,0.3);
+padding: 0.8rem 1rem; font-family: ‘Tajawal’, sans-serif;
+font-size: 0.9rem; outline: none; color: var(–text);
+transition: border-color 0.3s;
+}
+.modal-input:focus { border-color: var(–gold); }
+.modal-btn {
+background: var(–dark); color: var(–cream);
+border: none; padding: 1rem;
+font-family: ‘Tajawal’, sans-serif; font-size: 0.85rem;
+letter-spacing: 0.15em; cursor: pointer; transition: background 0.3s;
+}
+.modal-btn:hover { background: var(–burgundy); }
+
+/* ── TOAST ── */
+.toast {
+position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%) translateY(100px);
+background: var(–dark); color: var(–cream);
+padding: 1rem 2rem; font-size: 0.9rem;
+transition: transform 0.4s; z-index: 300;
+display: flex; align-items: center; gap: 0.8rem;
+}
+.toast.show { transform: translateX(-50%) translateY(0); }
+.toast-icon { color: var(–gold); }
+
+/* ── SCROLL TOP ── */
+.scroll-top {
+position: fixed; bottom: 2rem; right: 2rem; z-index: 100;
+width: 44px; height: 44px; background: var(–dark); color: var(–cream);
+border: none; cursor: pointer; font-size: 1rem;
+opacity: 0; pointer-events: none; transition: all 0.3s;
+display: flex; align-items: center; justify-content: center;
+}
+.scroll-top.visible { opacity: 1; pointer-events: all; }
+.scroll-top:hover { background: var(–gold); color: var(–dark); }
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes expandWidth { from { width: 0; } to { width: 60px; } }
+@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes scaleIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+
+.reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+nav { padding: 1rem 1.5rem; }
+.nav-links { display: none; }
+.hamburger { display: flex; }
+.nav-mobile { display: none; position: fixed; top: 60px; left: 0; right: 0; background: var(–dark); padding: 2rem; flex-direction: column; gap: 1.5rem; border-bottom: 1px solid rgba(201,169,110,0.2); z-index: 99; }
+.nav-mobile.open { display: flex; }
+.nav-mobile a { font-size: 1rem; color: rgba(255,255,255,0.85); text-decoration: none; padding-bottom: 1rem; border-bottom: 1px solid rgba(201,169,110,0.15); }
+
+```
+#hero { grid-template-columns: 1fr; min-height: auto; }
+.hero-left { padding: 3rem 1.5rem; }
+.hero-right { height: 400px; }
+.floating-card { left: 1rem; bottom: 1rem; }
+
+section { padding: 4rem 1.5rem; }
+#about, .order-grid, .location-grid { grid-template-columns: 1fr; gap: 3rem; }
+.about-visual { height: 350px; }
+.footer-top { grid-template-columns: 1fr; gap: 2rem; }
+.products-header { flex-direction: column; gap: 1rem; align-items: flex-start; }
+.form-row { grid-template-columns: 1fr; }
+footer { padding: 3rem 1.5rem 1.5rem; }
+.footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+```
+
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAV -->
+
+<nav id="navbar">
+  <a href="#" class="nav-logo">TUĞ<span>BA</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">من نحن</a></li>
+    <li><a href="#products">المجموعات</a></li>
+    <li><a href="#reviews">آراء العملاء</a></li>
+    <li><a href="#location">موقعنا</a></li>
+    <li><a href="#order" class="nav-cta">تواصل معنا</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile nav -->
+
+<div class="nav-mobile" id="mobileNav">
+  <a href="#about" onclick="toggleMenu()">من نحن</a>
+  <a href="#products" onclick="toggleMenu()">المجموعات</a>
+  <a href="#reviews" onclick="toggleMenu()">آراء العملاء</a>
+  <a href="#location" onclick="toggleMenu()">موقعنا</a>
+  <a href="#order" onclick="toggleMenu()">تواصل معنا</a>
+</div>
+
+<!-- HERO -->
+
+<section id="hero">
+  <div class="hero-left">
+    <span class="hero-tag">✦ الموضة التركية الفاخرة</span>
+    <h1 class="hero-title">
+      أناقة<br>
+      <em>لا حدود</em><br>
+      لها
+    </h1>
+    <p class="hero-sub">
+      أجمل الملابس النسائية التركية التي تجمع بين الحشمة والأناقة العصرية — الآن في قلب عمّان
+    </p>
+    <div class="hero-divider"></div>
+    <div class="hero-btns">
+      <a href="#products" class="btn-primary">تصفح المجموعات</a>
+      <a href="#order" class="btn-outline">تواصل معنا</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">٤.٦</div>
+        <div class="stat-label">تقييم العملاء</div>
+      </div>
+      <div>
+        <div class="stat-num">١٠٥ك</div>
+        <div class="stat-label">متابع على فيسبوك</div>
+      </div>
+      <div>
+        <div class="stat-num">١٠+</div>
+        <div class="stat-label">سنوات خبرة</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <!-- ضع صورة المتجر هنا -->
+    <div class="hero-img-placeholder">
+      <div class="big-logo">TUĞBA</div>
+      <p>JORDAN — AMMAN</p>
+    </div>
+    <!-- أو استخدم: <img src="hero.jpg" class="hero-img" alt="TUGBA Jordan"> -->
+    <div class="hero-overlay"></div>
+    <div class="floating-card">
+      <div class="fc-label">تقييم Google Maps</div>
+      <div class="fc-value">4.6 / 5.0</div>
+      <div class="fc-stars">★★★★★</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+
+<div class="marquee-bar">
+  <div class="marquee-track">
+    <span>TUĞBA Jordan</span><span class="marquee-dot">◆</span>
+    <span>الصويفية، عمّان</span><span class="marquee-dot">◆</span>
+    <span>ملابس تركية فاخرة</span><span class="marquee-dot">◆</span>
+    <span>أناقة وحشمة</span><span class="marquee-dot">◆</span>
+    <span>تصاميم حصرية</span><span class="marquee-dot">◆</span>
+    <span>TUĞBA Jordan</span><span class="marquee-dot">◆</span>
+    <span>الصويفية، عمّان</span><span class="marquee-dot">◆</span>
+    <span>ملابس تركية فاخرة</span><span class="marquee-dot">◆</span>
+    <span>أناقة وحشمة</span><span class="marquee-dot">◆</span>
+    <span>تصاميم حصرية</span><span class="marquee-dot">◆</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="about-visual reveal">
+    <div class="about-img-main">
+      <!-- <img src="about.jpg" alt="TUGBA Store"> -->
+      <span class="placeholder-text">TUĞBA</span>
+    </div>
+    <div class="about-img-accent">
+      <span class="accent-logo">TUĞBA</span>
+    </div>
+  </div>
+  <div class="about-content reveal">
+    <span class="section-tag">✦ قصتنا</span>
+    <h2 class="section-title">أكثر من مجرد<br>متجر ملابس</h2>
+    <p>نحن أسرة TUĞBA Jordan، نؤمن بأن كل امرأة تستحق الأفضل. نجلب لكِ أجمل التصاميم التركية التي تجمع بين الأناقة العصرية والحشمة الأصيلة، لتكوني دائماً في أبهى صورة.</p>
+    <p>متجرنا في قلب الصويفية بعمّان يرحب بكِ لتجربة تسوق راقية وخدمة تليق بكِ.</p>
+    <div class="about-features">
+      <div class="feat-item">
+        <div class="feat-icon">🇹🇷</div>
+        <div class="feat-text">تصاميم تركية أصيلة ومتجددة</div>
+      </div>
+      <div class="feat-item">
+        <div class="feat-icon">✨</div>
+        <div class="feat-text">أقمشة فاخرة عالية الجودة</div>
+      </div>
+      <div class="feat-item">
+        <div class="feat-icon">👗</div>
+        <div class="feat-text">مقاسات متنوعة لكل الأجسام</div>
+      </div>
+      <div class="feat-item">
+        <div class="feat-icon">🤝</div>
+        <div class="feat-text">خدمة عملاء احترافية وودودة</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section id="products">
+  <div class="products-header reveal">
+    <div>
+      <span class="section-tag">✦ مجموعاتنا</span>
+      <h2 class="section-title">أحدث التصاميم</h2>
+    </div>
+    <a href="#order" class="btn-outline">طلب خاص</a>
+  </div>
+  <div class="products-grid" id="productsGrid">
+
+```
+<!-- PRODUCT 1 -->
+<div class="product-card reveal" onclick="openModal('فستان كلاسيك')">
+  <div class="product-img-wrap">
+    <!-- <img src="product1.jpg" class="product-img" alt=""> -->
+    <div class="product-placeholder">
+      <span class="ph-icon">👗</span>
+      <span class="ph-text">صورة المنتج</span>
+    </div>
+    <span class="product-badge">جديد</span>
+    <div class="product-overlay"><button>استفسار الآن</button></div>
+  </div>
+  <div class="product-info">
+    <div class="product-name">فستان كلاسيك بورغندي</div>
+    <div class="product-meta">
+      <span class="product-category">فساتين</span>
+      <span class="product-price">استفسري عن السعر</span>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCT 2 -->
+<div class="product-card reveal" onclick="openModal('طقم تركي فاخر')">
+  <div class="product-img-wrap">
+    <div class="product-placeholder">
+      <span class="ph-icon">👘</span>
+      <span class="ph-text">صورة المنتج</span>
+    </div>
+    <div class="product-overlay"><button>استفسار الآن</button></div>
+  </div>
+  <div class="product-info">
+    <div class="product-name">طقم تركي فاخر</div>
+    <div class="product-meta">
+      <span class="product-category">أطقم</span>
+      <span class="product-price">استفسري عن السعر</span>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCT 3 -->
+<div class="product-card reveal" onclick="openModal('عباية مطرزة')">
+  <div class="product-img-wrap">
+    <div class="product-placeholder">
+      <span class="ph-icon">🪡</span>
+      <span class="ph-text">صورة المنتج</span>
+    </div>
+    <span class="product-badge">مميز</span>
+    <div class="product-overlay"><button>استفسار الآن</button></div>
+  </div>
+  <div class="product-info">
+    <div class="product-name">عباية مطرزة بالكريستال</div>
+    <div class="product-meta">
+      <span class="product-category">عبايات</span>
+      <span class="product-price">استفسري عن السعر</span>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCT 4 -->
+<div class="product-card reveal" onclick="openModal('معطف شيك')">
+  <div class="product-img-wrap">
+    <div class="product-placeholder">
+      <span class="ph-icon">🧥</span>
+      <span class="ph-text">صورة المنتج</span>
+    </div>
+    <div class="product-overlay"><button>استفسار الآن</button></div>
+  </div>
+  <div class="product-info">
+    <div class="product-name">معطف شيك موسم الخريف</div>
+    <div class="product-meta">
+      <span class="product-category">معاطف</span>
+      <span class="product-price">استفسري عن السعر</span>
+    </div>
+  </div>
+</div>
+```
+
+  </div>
+  <div style="text-align:center; margin-top:3rem;" class="reveal">
+    <p style="color:var(--muted); font-size:0.9rem; margin-bottom:1.5rem;">لمشاهدة المجموعة الكاملة، تواصلي معنا مباشرة</p>
+    <a href="tel:0796707048" class="btn-primary">📞 اتصلي بنا</a>
+  </div>
+</section>
+
+<!-- ORDER -->
+
+<section id="order">
+  <div style="text-align:center; margin-bottom:1rem;" class="reveal">
+    <span class="section-tag">✦ تواصل معنا</span>
+    <h2 class="section-title">طلب أو استفسار؟<br>نحن هنا لك</h2>
+  </div>
+  <div class="order-grid">
+    <div class="order-info reveal">
+      <p>سواء كان لديكِ سؤال عن المقاسات، تريدين الاستفسار عن منتج معين، أو تودين تقديم طلب خاص — فريقنا مستعد لمساعدتك.</p>
+      <div class="contact-items">
+        <div class="contact-item">
+          <span class="c-icon">📞</span>
+          <div class="c-text"><a href="tel:0796707048">07 9670 7048</a></div>
+        </div>
+        <div class="contact-item">
+          <span class="c-icon">☎️</span>
+          <div class="c-text"><a href="tel:065850013">065850013</a></div>
+        </div>
+        <div class="contact-item">
+          <span class="c-icon">📧</span>
+          <div class="c-text"><a href="mailto:abdingroup@gmail.com">abdingroup@gmail.com</a></div>
+        </div>
+        <div class="contact-item">
+          <span class="c-icon">📍</span>
+          <div class="c-text">ش. باريس 50، الصويفية، عمّان، الأردن</div>
+        </div>
+        <div class="contact-item">
+          <span class="c-icon">🕐</span>
+          <div class="c-text">يومياً من ١٠ صباحاً — ٩ مساءً</div>
+        </div>
+        <div class="contact-item">
+          <span class="c-icon">📘</span>
+          <div class="c-text"><a href="https://www.facebook.com/TUGBAJordan" target="_blank">TUĞBA Jordan — Facebook</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="order-form reveal">
+      <div class="form-row">
+        <div class="form-group">
+          <label>الاسم الكريم</label>
+          <input type="text" id="fname" placeholder="اسمك">
+        </div>
+        <div class="form-group">
+          <label>رقم الهاتف</label>
+          <input type="tel" id="fphone" placeholder="07x xxx xxxx">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>نوع الطلب</label>
+        <select id="ftype">
+          <option value="">اختاري...</option>
+          <option>استفسار عن منتج</option>
+          <option>طلب مقاس معين</option>
+          <option>حجز قطعة</option>
+          <option>طلب خاص</option>
+          <option>أخرى</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>تفاصيل الطلب أو الاستفسار</label>
+        <textarea id="fmsg" placeholder="اكتبي تفاصيل طلبك هنا..."></textarea>
+      </div>
+      <button class="form-submit" onclick="submitForm()">إرسال ✦</button>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+
+<section id="reviews">
+  <div class="reviews-intro reveal">
+    <span class="section-tag">✦ آراء العملاء</span>
+    <h2 class="section-title">ماذا يقولون عنّا</h2>
+    <div class="overall-rating">
+      <span class="rating-num">4.6</span>
+      <div>
+        <div class="rating-stars">★★★★★</div>
+        <div class="rating-count">17 مراجعة على Google Maps</div>
+      </div>
+    </div>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card reveal">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"خيارات ممتازة ومتنوعة، خاصةً إذا كنتِ تبحثين عن تصاميم مختلفة عن التصاميم التقليدية."</p>
+      <div class="review-author">
+        <div class="review-avatar">I</div>
+        <span class="review-name">Ibrahim Younis</span>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"كان الموظفون متعاونين حقاً، وأمكنهم العثور على مقاسي بسهولة. تجربة تسوق ممتازة!"</p>
+      <div class="review-author">
+        <div class="review-avatar">L</div>
+        <span class="review-name">Lisa</span>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"أناقة في الارتداء — بالضبط ما كنت أبحث عنه. الجودة تستحق."</p>
+      <div class="review-author">
+        <div class="review-avatar">H</div>
+        <span class="review-name">Hanan Abudalu</span>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"شكراً للبائعة السمراء، لطيفة وخدومة جداً. سأعود للتأكيد!"</p>
+      <div class="review-author">
+        <div class="review-avatar">L</div>
+        <span class="review-name">Layla</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+
+<section id="location">
+  <div class="location-grid">
+    <div class="reveal">
+      <span class="section-tag">✦ موقعنا</span>
+      <h2 class="section-title">تفضلي<br>بزيارتنا</h2>
+      <p>نتشرف بزيارتكِ في متجرنا بقلب الصويفية. فريقنا في انتظاركِ لمساعدتك في اختيار ما يناسبك.</p>
+      <div class="hours-list">
+        <div class="hour-row"><span class="hour-day">السبت — الخميس</span><span class="hour-time">١٠:٠٠ ص — ٩:٠٠ م</span></div>
+        <div class="hour-row"><span class="hour-day">الجمعة</span><span class="hour-time">٢:٠٠ م — ٩:٠٠ م</span></div>
+      </div>
+      <a href="https://maps.app.goo.gl/33qoW2hCoJmkn1Xm6" target="_blank" class="directions-btn">📍 احصلي على الاتجاهات</a>
+    </div>
+    <div class="reveal">
+      <iframe
+        class="map-embed"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3384.5!2d35.8697!3d31.9581!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sTugba+Jordan!5e0!3m2!1sar!2sjo!4v1"
+        allowfullscreen loading="lazy">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">TUĞ<span>BA</span></div>
+      <p class="footer-about">متجر ملابس نسائية تركية فاخرة في قلب عمّان. نجمع بين أناقة الموضة التركية وذوق المرأة الأردنية المميزة.</p>
+    </div>
+    <div>
+      <div class="footer-heading">روابط سريعة</div>
+      <ul class="footer-links">
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#products">المجموعات</a></li>
+        <li><a href="#reviews">المراجعات</a></li>
+        <li><a href="#location">موقعنا</a></li>
+        <li><a href="#order">تواصل معنا</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">تواصل معنا</div>
+      <ul class="footer-links">
+        <li><a href="tel:0796707048">07 9670 7048</a></li>
+        <li><a href="tel:065850013">065850013</a></li>
+        <li><a href="mailto:abdingroup@gmail.com">abdingroup@gmail.com</a></li>
+        <li><a href="#">ش. باريس 50، الصويفية، عمّان</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2025 TUĞBA Jordan. جميع الحقوق محفوظة.</span>
+    <div class="social-links">
+      <a href="https://www.facebook.com/TUGBAJordan" target="_blank" class="social-link">f</a>
+      <a href="https://wa.me/962796707048" target="_blank" class="social-link">W</a>
+    </div>
+  </div>
+</footer>
+
+<!-- PRODUCT MODAL -->
+
+<div class="modal" id="productModal">
+  <div class="modal-bg" onclick="closeModal()"></div>
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-title" id="modalProductName">اسم المنتج</div>
+    <p class="modal-sub">أرسلي طلبك وسنتواصل معكِ في أقرب وقت</p>
+    <div class="modal-form">
+      <input class="modal-input" type="text" placeholder="اسمك الكريم" id="mName">
+      <input class="modal-input" type="tel" placeholder="رقم هاتفك" id="mPhone">
+      <input class="modal-input" type="text" placeholder="المقاس المطلوب" id="mSize">
+      <textarea class="modal-input" placeholder="أي تفاصيل إضافية..." id="mNote" rows="3" style="resize:vertical"></textarea>
+      <button class="modal-btn" onclick="submitModal()">إرسال الطلب ✦</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+
+<div class="toast" id="toast">
+  <span class="toast-icon">✓</span>
+  <span id="toastMsg">تم إرسال طلبك بنجاح!</span>
+</div>
+
+<!-- SCROLL TOP -->
+
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  // Nav scroll
+  window.addEventListener('scroll', () => {
+    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+    document.getElementById('scrollTop').classList.toggle('visible', window.scrollY > 400);
+  });
+
+  // Mobile menu
+  function toggleMenu() {
+    document.getElementById('mobileNav').classList.toggle('open');
+  }
+
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(r => observer.observe(r));
+
+  // Modal
+  function openModal(name) {
+    document.getElementById('modalProductName').textContent = name;
+    document.getElementById('productModal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal() {
+    document.getElementById('productModal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function submitModal() {
+    const n = document.getElementById('mName').value;
+    const p = document.getElementById('mPhone').value;
+    if (!n || !p) { alert('يرجى إدخال الاسم ورقم الهاتف'); return; }
+    closeModal();
+    showToast('تم إرسال طلبك! سنتواصل معكِ قريباً 💛');
+  }
+
+  // Form submit
+  function submitForm() {
+    const n = document.getElementById('fname').value;
+    const p = document.getElementById('fphone').value;
+    if (!n || !p) { alert('يرجى إدخال الاسم ورقم الهاتف'); return; }
+    showToast('تم إرسال رسالتك بنجاح! سنتواصل معكِ قريباً 💛');
+    document.getElementById('fname').value = '';
+    document.getElementById('fphone').value = '';
+    document.getElementById('ftype').value = '';
+    document.getElementById('fmsg').value = '';
+  }
+
+  // Toast
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    document.getElementById('toastMsg').textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 4000);
+  }
+</script>
+
+</body>
+</html>
